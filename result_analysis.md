@@ -526,3 +526,9 @@ v3 值得继续。它首次给出 CCI 作为未来稳定性信号的中等证据
 ## 2026-05-31 `berlin_cellular_dqi_candidate_pool_v5_evidence`
 
 本节实验分析已拆分到 [experiment_analysis/2026-05-31/2026-05-31_berlin_cellular_dqi_candidate_pool_v5_evidence_result_analysis.md](experiment_analysis/2026-05-31/2026-05-31_berlin_cellular_dqi_candidate_pool_v5_evidence_result_analysis.md)，后续以该独立文件为准。
+
+---
+
+## 2026-06-10 `berlin_cellular_dqi_downlink_v11_temporal_transformer_cci_robustness`
+
+本节实验分析已拆分到 [experiment_analysis/2026-06-10/2026-06-10_berlin_cellular_dqi_downlink_v11_temporal_transformer_cci_robustness_result_analysis.md](experiment_analysis/2026-06-10/2026-06-10_berlin_cellular_dqi_downlink_v11_temporal_transformer_cci_robustness_result_analysis.md)，后续以该独立文件为准。

@@ -1,8 +1,8 @@
 # ===== Datasets (too large, stored locally) =====
-data/
+/data/
 
 # ===== Experiment outputs (regeneratable) =====
-results/
+/results/
 
 # ===== Python cache & build artifacts =====
 __pycache__/
