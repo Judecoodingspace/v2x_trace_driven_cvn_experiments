@@ -1,0 +1,23 @@
+% Requires \usepackage{booktabs}
+% This table uses the v7 window-current candidate-ranking track.
+% CCI is excluded because it is treated as a future-stability condition
+% variable rather than a primary instantaneous DQI feature.
+
+\begin{table}[t]
+\centering
+\caption{Feature contribution for DQI-based candidate ranking.}
+\label{tab:dqi_feature_contribution}
+\begin{tabular}{lrrr}
+\toprule
+Feature combination & MSE & Pearson correlation & Top-1 gain (Mbps) \\
+\midrule
+BW only & 0.0094 & 0.3691 & 36.67 \\
+SNR only & 0.0060 & 0.6462 & 45.18 \\
+RSS only & 0.0077 & 0.4497 & 28.87 \\
+BW + SNR & 0.0058 & 0.7091 & 49.57 \\
+BW + RSS & 0.0076 & 0.4903 & 29.41 \\
+SNR + RSS & 0.0063 & 0.5986 & 39.43 \\
+BW + SNR + RSS & 0.0061 & 0.6524 & 41.99 \\
+\bottomrule
+\end{tabular}
+\end{table}

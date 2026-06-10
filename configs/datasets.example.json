@@ -1,0 +1,34 @@
+{
+  "raw_root": "data/raw",
+  "processed_root": "data/processed",
+  "datasets": {
+    "berlin_v2x": {
+      "raw_dir": "data/raw/BerlinV2X",
+      "processed_dir": "data/processed/berlin_v2x",
+      "expected_files": [
+        "cellular_dataframe.parquet",
+        "sidelink_dataframe.parquet"
+      ],
+      "source_url": "https://github.com/fraunhoferhhi/BerlinV2X"
+    },
+    "bme_v2xdatasets": {
+      "raw_dir": "data/raw/BME_v2xdatasets",
+      "processed_dir": "data/processed/bme_v2xdatasets",
+      "expected_files": [
+        "Rx.json",
+        "Tx.json"
+      ],
+      "source_url": "https://github.com/BMEAutomatedDrive/v2xdatasets"
+    },
+    "see_v2x": {
+      "raw_dir": "data/raw/SEE_V2X",
+      "processed_dir": "data/processed/see_v2x",
+      "expected_files": [
+        "application-layer traces",
+        "MAC traces",
+        "USRP sidelink traces"
+      ],
+      "source_url": "https://cisl.ucr.edu/SEE-V2X/"
+    }
+  }
+}

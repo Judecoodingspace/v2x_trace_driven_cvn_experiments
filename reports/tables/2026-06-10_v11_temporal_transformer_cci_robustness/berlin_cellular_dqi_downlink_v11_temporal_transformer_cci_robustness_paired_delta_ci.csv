@@ -1,0 +1,17 @@
+horizon_seconds,left_run,right_run,metric,point_delta_left_minus_right,ci_low,ci_high,bootstrap_samples,paired_groups,direction
+3,transformer_temporal_60s,ridge_temporal_all,mae,0.10528278676714006,0.09377647643969608,0.09514028255300924,5,9942,negative_better
+3,transformer_temporal_60s,ridge_temporal_all,ranking_accuracy,-0.2829797047970479,-0.28715405904059044,-0.2806734317343173,5,4336,positive_better
+3,transformer_temporal_60s,ridge_temporal_all,top1_gain_vs_random_mbps,-12.179772370848724,-12.518064875461256,-11.706844626383765,5,4336,positive_better
+3,transformer_temporal_60s,ridge_temporal_all,mean_regret_mbps,12.179772370848708,11.221867781365313,12.706139621771216,5,4336,negative_better
+3,transformer_temporal_60s,ridge_temporal_30s,mae,0.10065235144934769,0.08800661722197281,0.09172277625248308,5,9942,negative_better
+3,transformer_temporal_60s,ridge_temporal_30s,ranking_accuracy,-0.27329335793357934,-0.27776752767527674,-0.25964022140221404,5,4336,positive_better
+3,transformer_temporal_60s,ridge_temporal_30s,top1_gain_vs_random_mbps,-11.969045894833954,-12.624939783210332,-11.522533579335793,5,4336,positive_better
+3,transformer_temporal_60s,ridge_temporal_30s,mean_regret_mbps,11.969045894833949,11.537648593173433,12.355437892066421,5,4336,negative_better
+3,transformer_temporal_60s,hist_target_mean_30s_fallback,mae,0.08866202362777678,0.075091473102267,0.07795806509058917,5,9942,negative_better
+3,transformer_temporal_60s,hist_target_mean_30s_fallback,ranking_accuracy,-0.2587638376383763,-0.2701337638376384,-0.2534132841328413,5,4336,positive_better
+3,transformer_temporal_60s,hist_target_mean_30s_fallback,top1_gain_vs_random_mbps,-11.375551199262006,-11.805734086715868,-10.979406365313652,5,4336,positive_better
+3,transformer_temporal_60s,hist_target_mean_30s_fallback,mean_regret_mbps,11.375551199261993,10.557265682656826,11.904182887453874,5,4336,negative_better
+3,ridge_temporal_all,ridge_snr_bw_cci_interactions,mae,-0.04911082339798106,-0.05176670145941575,-0.04973369966713653,5,9942,negative_better
+3,ridge_temporal_all,ridge_snr_bw_cci_interactions,ranking_accuracy,0.12869003690036895,0.11918819188191881,0.13180350553505535,5,4336,positive_better
+3,ridge_temporal_all,ridge_snr_bw_cci_interactions,top1_gain_vs_random_mbps,4.666250000000019,3.984722324723247,4.651589483394835,5,4336,positive_better
+3,ridge_temporal_all,ridge_snr_bw_cci_interactions,mean_regret_mbps,-4.66625,-4.84949930811808,-4.200755073800738,5,4336,negative_better

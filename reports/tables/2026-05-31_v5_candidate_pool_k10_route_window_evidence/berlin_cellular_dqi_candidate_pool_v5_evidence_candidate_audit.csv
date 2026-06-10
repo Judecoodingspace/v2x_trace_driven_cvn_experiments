@@ -1,0 +1,6 @@
+pool_mode,split,rows,groups,group_size_min,group_size_mean,group_size_max,future_label_rows,future_groups_any,future_groups_size_ge_2,same_bandwidth_groups,different_bandwidth_groups,candidate_age_sec_mean,candidate_age_sec_p90,candidate_age_sec_max,note
+exact_timestamp,test,15435.0,10374.0,1.0,1.4878542510121457,2.0,14278.0,9942.0,4336,6060.0,4314.0,0.0,0.0,0.0,
+exact_timestamp,train,36015.0,16967.0,1.0,2.122649849708257,4.0,34031.0,16777.0,14287,16506.0,461.0,0.0,0.0,0.0,
+same_device_window,test,135050.0,13505.0,10.0,10.0,10.0,12532.0,12532.0,0,8693.0,4812.0,258.9169492780452,573.0,900.0,
+same_device_window,train,220100.0,22010.0,10.0,10.0,10.0,20683.0,20681.0,2,17843.0,4167.0,270.68375283961836,581.0,900.0,
+same_device_window,test,,,,,,,,0,,,,,,Window-pool future ranking is disabled when this value is zero.

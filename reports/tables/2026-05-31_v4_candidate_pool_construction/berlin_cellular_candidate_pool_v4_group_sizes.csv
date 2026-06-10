@@ -1,0 +1,9 @@
+pool_mode,split,window_seconds,candidate_k,group_size,groups,share,total_groups
+exact_timestamp,test,0,1,1,5313,1.0,5313
+exact_timestamp,test,0,2,2,5061,1.0,5061
+exact_timestamp,train,0,1,1,1223,1.0,1223
+exact_timestamp,train,0,2,2,13652,1.0,13652
+exact_timestamp,train,0,3,3,880,1.0,880
+exact_timestamp,train,0,4,4,1212,1.0,1212
+same_device_window,test,900,10,10,13505,1.0,13505
+same_device_window,train,900,10,10,22010,1.0,22010

@@ -1,0 +1,38 @@
+# ===== Datasets (too large, stored locally) =====
+data/
+
+# ===== Experiment outputs (regeneratable) =====
+results/
+
+# ===== Python cache & build artifacts =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ===== Claude Code local config =====
+.claude/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Virtual environment =====
+venv/
+.venv/
+env/
+.env/
+
+# ===== Matplotlib cache =====
+matplotlib_cache/

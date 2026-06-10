@@ -1,0 +1,7 @@
+evaluation_track,pool_mode,stratum,feature,groups,ranking_accuracy,top1_gain_vs_random,mean_regret
+exact_future,exact_timestamp,same_bandwidth,snr_db,625,0.7152,12.939452799999998,4.1739792
+exact_future,exact_timestamp,same_bandwidth,rss_dbm,625,0.8416,15.345020800000007,1.7684111999999996
+exact_future,exact_timestamp,same_bandwidth,cci,379,0.5646437994722955,3.7013931398416844,8.278955145118735
+window_current,same_device_window,same_bandwidth,snr_db,8693,0.597377200046014,61.53885217991487,10.092541125043137
+window_current,same_device_window,same_bandwidth,rss_dbm,8693,0.3985965719544461,40.68788703554584,30.943506269412172
+window_current,same_device_window,same_bandwidth,cci,8693,0.26135971471298747,16.653416772115484,54.97797653284252

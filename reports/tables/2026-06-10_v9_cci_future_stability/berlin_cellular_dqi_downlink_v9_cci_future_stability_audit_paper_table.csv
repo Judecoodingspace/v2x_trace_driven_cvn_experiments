@@ -1,0 +1,9 @@
+section,horizon_seconds,run,features,cci_mode,mae,spearman,ranking_accuracy,top1_gain_vs_random_mbps,mean_regret_mbps,top1_delta_vs_no_cci_mbps,top1_delta_ci_low,top1_delta_ci_high
+future_ranking,3,snr_bandwidth_rule,"snr_db,bandwidth_mhz",no_cci,0.23100857100660957,0.7342864082031512,0.7686808118081181,23.679107011070116,6.249332795202952,,,
+future_ranking,3,snr_bandwidth_rule_soft_cci_penalty,"snr_db,bandwidth_mhz,cci",soft_multiplicative_penalty,0.20342788599962813,0.7272441535501194,0.7707564575645757,23.751016605166058,6.177423201107011,0.071909594095942,-0.03555869464944649,0.18128401752767526
+future_ranking,3,ridge_snr_bw,"snr_db,bandwidth_mhz",absent,0.08956460616401818,0.7376602246921881,0.7825184501845018,23.80719280442804,6.121247001845018,,,
+future_ranking,3,ridge_snr_bw_cci,"snr_db,bandwidth_mhz,cci",ordinary_feature,0.08988022727071493,0.7341540366146191,0.7806734317343174,23.739508302583033,6.1889315036900365,-0.06768450184500807,-0.17451810424354244,0.03272785977859774
+future_ranking,3,ridge_snr_bw_cci_interactions,"snr_db,bandwidth_mhz,cci,snr_db_x_cci,bandwidth_mhz_x_cci",interaction_terms,0.09020083432264614,0.7323929451231299,0.7855166051660517,24.279944188191877,5.6484956180811805,0.4727513837638355,0.1691515221402214,0.8021465636531365
+cci_decay_gap,3,low_vs_high_cci_low_instant_dqi,snr_bandwidth_rule bins,stability_stratifier,,,,,,-0.552324313767267,-1.423768770720952,0.32505353971159334
+cci_decay_gap,3,low_vs_high_cci_mid_instant_dqi,snr_bandwidth_rule bins,stability_stratifier,,,,,,0.0782561582840742,-1.15142886441267,1.3642585719693465
+cci_decay_gap,3,low_vs_high_cci_high_instant_dqi,snr_bandwidth_rule bins,stability_stratifier,,,,,,-0.2659379239847597,-2.411520316420407,1.5408680257411012

@@ -1,0 +1,2 @@
+horizon_seconds,epoch,train_loss,val_loss,best_val_loss,best_epoch,early_stopped,run_scope
+3,1,0.1181173229124397,0.02145496290177107,0.02145496290177107,1,False,main_split

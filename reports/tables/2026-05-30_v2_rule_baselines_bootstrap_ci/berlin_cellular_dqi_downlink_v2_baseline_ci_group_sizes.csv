@@ -1,0 +1,13 @@
+split,group_size,timestamp_groups,share,total_timestamp_groups,ranking_eligible
+train,1,1223,0.07208109860317086,16967,False
+train,2,13652,0.8046207343667119,16967,True
+train,3,880,0.05186538574880651,16967,True
+train,4,1212,0.07143278128131078,16967,True
+train,>=5,0,0.0,16967,True
+train,all,16967,1.0,16967,False
+test,1,5313,0.5121457489878543,10374,False
+test,2,5061,0.48785425101214575,10374,True
+test,3,0,0.0,10374,True
+test,4,0,0.0,10374,True
+test,>=5,0,0.0,10374,True
+test,all,10374,1.0,10374,False

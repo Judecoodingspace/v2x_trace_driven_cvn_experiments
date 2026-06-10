@@ -1,0 +1,17 @@
+horizon_seconds,left_run,right_run,metric,point_delta_left_minus_right,ci_low,ci_high,bootstrap_samples,paired_groups,direction
+3,ridge_snr_rss,ridge_snr_only,mae,-0.0020452150720719348,-0.0032498556587907956,-0.002548031381582476,1000,9942,negative_better
+3,ridge_snr_rss,ridge_snr_only,ranking_accuracy,0.0265221402214022,0.014760147601476014,0.038514760147601475,1000,4336,positive_better
+3,ridge_snr_rss,ridge_snr_only,top1_gain_vs_random_mbps,-0.3924930811808025,-1.281694188191882,0.4415188537822877,1000,4336,positive_better
+3,ridge_snr_rss,ridge_snr_only,mean_regret_mbps,0.3924930811808096,-0.45045514298892986,1.2213558579335795,1000,4336,negative_better
+3,ridge_rss_bw,ridge_bandwidth_only,mae,-0.013139500688016406,-0.016273543628778177,-0.014972416671189022,1000,9942,negative_better
+3,ridge_rss_bw,ridge_bandwidth_only,ranking_accuracy,-0.10977859778597787,-0.12845940959409594,-0.0915590405904059,1000,4336,positive_better
+3,ridge_rss_bw,ridge_bandwidth_only,top1_gain_vs_random_mbps,-10.983610470479718,-12.08432584755535,-9.928818323339483,1000,4336,positive_better
+3,ridge_rss_bw,ridge_bandwidth_only,mean_regret_mbps,10.983610470479707,9.872606348016603,12.120981434501847,1000,4336,negative_better
+3,ridge_snr_rss_bw,ridge_snr_bw,mae,-0.00018965901311972233,-0.0015861938741196682,-0.0009078037638743242,1000,9942,negative_better
+3,ridge_snr_rss_bw,ridge_snr_bw,ranking_accuracy,-0.04151291512915123,-0.053280673431734316,-0.029750922509225092,1000,4336,positive_better
+3,ridge_snr_rss_bw,ridge_snr_bw,top1_gain_vs_random_mbps,-3.5147324723247237,-4.220749711715866,-2.808400945571956,1000,4336,positive_better
+3,ridge_snr_rss_bw,ridge_snr_bw,mean_regret_mbps,3.5147324723247246,2.9015974976937273,4.1712661439114385,1000,4336,negative_better
+3,ridge_snr_rss_bw_cci,ridge_snr_bw_cci,mae,-4.695337207581696e-05,-0.0014311447929317267,-0.0007649563884856018,1000,9942,negative_better
+3,ridge_snr_rss_bw_cci,ridge_snr_bw_cci,ranking_accuracy,-0.04174354243542433,-0.05304428044280443,-0.02952029520295203,1000,4336,positive_better
+3,ridge_snr_rss_bw_cci,ridge_snr_bw_cci,top1_gain_vs_random_mbps,-3.507218634686353,-4.182387050276753,-2.8452094672509225,1000,4336,positive_better
+3,ridge_snr_rss_bw_cci,ridge_snr_bw_cci,mean_regret_mbps,3.507218634686347,2.854311231549816,4.168527041051661,1000,4336,negative_better

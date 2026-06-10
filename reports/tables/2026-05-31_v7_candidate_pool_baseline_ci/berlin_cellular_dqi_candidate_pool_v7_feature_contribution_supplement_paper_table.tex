@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Feature contribution for window-current candidate ranking.}
+\label{tab:dqi_feature_contribution_window_current}
+\begin{tabular}{lrrrr}
+\toprule
+Feature combination & MSE & Pearson $r$ & Top-1 gain & $\Delta$ gain \\
+ & & & (Mbps) & vs. BW (Mbps) \\
+\midrule
+BW only & 0.0094 & 0.3691 & 36.67 & 0.00 \\
+SNR only & 0.0060 & 0.6462 & 45.18 & 8.50 \\
+RSS only & 0.0077 & 0.4497 & 28.87 & -7.80 \\
+CCI only & 0.0095 & 0.0698 & 14.99 & -21.68 \\
+BW + SNR & 0.0058 & 0.7091 & 49.57 & 12.90 \\
+BW + RSS & 0.0076 & 0.4903 & 29.41 & -7.26 \\
+SNR + RSS & 0.0063 & 0.5986 & 39.43 & 2.76 \\
+BW + SNR + RSS (additive) & 0.0061 & 0.6524 & 41.99 & 5.32 \\
+BW + SNR + RSS + CCI (additive) & 0.0061 & 0.6516 & 41.99 & 5.32 \\
+BW + SNR + RSS (MLP) & 0.0061 & 0.6393 & 41.73 & 5.06 \\
+BW + SNR + RSS + CCI (MLP additive) & 0.0056 & 0.7084 & 46.93 & 10.26 \\
+BW + SNR + RSS (MLP) x CCI (gated) & 0.0076 & 0.6278 & 41.28 & 4.61 \\
+\bottomrule
+\end{tabular}
+\end{table}

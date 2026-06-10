@@ -1,0 +1,25 @@
+scope,metric,value,note
+all,rows,51450.0,Rows before future-label filtering.
+all,timestamp_groups,27341.0,Groups used for approximate timestamp ranking.
+all,timestamp_groups_size_ge_2,20805.0,Ranking-eligible timestamp groups.
+all,timestamp_device_groups,51450.0,Strict same-device timestamp groups.
+all,timestamp_device_groups_size_ge_2,0.0,"If zero, the trace has no same-device simultaneous multi-candidate group."
+all,timestamp_device_max_size,1.0,Maximum same-device candidates per timestamp.
+train,rows,36015.0,Rows before future-label filtering.
+train,timestamp_groups,16967.0,Groups used for approximate timestamp ranking.
+train,timestamp_groups_size_ge_2,15744.0,Ranking-eligible timestamp groups.
+train,timestamp_device_groups,36015.0,Strict same-device timestamp groups.
+train,timestamp_device_groups_size_ge_2,0.0,"If zero, the trace has no same-device simultaneous multi-candidate group."
+train,timestamp_device_max_size,1.0,Maximum same-device candidates per timestamp.
+test,rows,15435.0,Rows before future-label filtering.
+test,timestamp_groups,10374.0,Groups used for approximate timestamp ranking.
+test,timestamp_groups_size_ge_2,5061.0,Ranking-eligible timestamp groups.
+test,timestamp_device_groups,15435.0,Strict same-device timestamp groups.
+test,timestamp_device_groups_size_ge_2,0.0,"If zero, the trace has no same-device simultaneous multi-candidate group."
+test,timestamp_device_max_size,1.0,Maximum same-device candidates per timestamp.
+train_3s,future_label_rows,34031.0,Rows with exact same device/channel future label.
+train_3s,future_label_share,0.9449118422879356,Share retained after exact future-label matching.
+train_3s,future_ranking_groups,14287.0,Ranking-eligible groups after future-label filtering.
+test_3s,future_label_rows,14278.0,Rows with exact same device/channel future label.
+test_3s,future_label_share,0.9250404923874311,Share retained after exact future-label matching.
+test_3s,future_ranking_groups,4336.0,Ranking-eligible groups after future-label filtering.

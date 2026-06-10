@@ -1,0 +1,38 @@
+flowchart TD
+    A[原始 Berlin cellular PCell 表<br/>每行是某设备在某时刻的服务 PCell 观测]:::input
+    B[当前严格候选定义<br/>按 timestamp 分组]:::process
+    C[同一 timestamp + device<br/>候选数最大为 1]:::warning
+    D[同一 timestamp 跨设备<br/>候选数 1 到 4]:::warning
+
+    A --> B
+    B --> C
+    B --> D
+
+    D -. 当前 v1/v2/v3 ranking 近似评估 .-> E[严格同 timestamp ranking<br/>保留为真实 baseline]:::output
+
+    A --> F[先做 train/test 时间划分<br/>禁止跨 split 构造候选]:::process
+    F --> G[选择 anchor<br/>anchor_timestamp + anchor_device]:::process
+
+    G --> H[方案一：same-device window pool<br/>同一设备历史窗口 t-W 到 t]:::process
+    H --> I[每个 channel_id 取最近一条真实观测<br/>保留 candidate_age_sec]:::process
+    I --> J[固定 K=10 主扩充候选池<br/>推荐 W=900s]:::output
+
+    G --> K[方案二：fleet-window pool<br/>所有设备历史窗口 t-W 到 t]:::process
+    K --> L[网络侧车队上报候选库<br/>每个 channel_id 取最近观测]:::process
+    L --> M[K=10 或 K=15 补充评估<br/>推荐 W=600s/900s/1800s]:::output
+
+    J --> N[候选真实标签<br/>target_value / throughput_mbps 来自观测行]:::process
+    M --> N
+    N --> O[future-stability 标签<br/>同 device + channel_id 的 t+3s 真实观测]:::process
+    O --> P[多候选 ranking 评估<br/>Top-1/Top-3 gain, regret, NDCG@3/5]:::output
+
+    P --> Q[必须分层报告<br/>candidate_age_sec / bandwidth strata / group size]:::output
+
+    R[不允许作为主证据<br/>复制样本凑候选 / 随机扰动特征 / 使用未来窗口构造候选]:::danger
+    R -. 只能做 stress test 或不用 .-> P
+
+    classDef input fill:#dbeafe,stroke:#1d4ed8,color:#111827;
+    classDef process fill:#dcfce7,stroke:#15803d,color:#111827;
+    classDef output fill:#ffedd5,stroke:#c2410c,color:#111827;
+    classDef warning fill:#fef9c3,stroke:#a16207,color:#111827;
+    classDef danger fill:#fee2e2,stroke:#b91c1c,color:#111827;

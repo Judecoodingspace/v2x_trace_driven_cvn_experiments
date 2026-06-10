@@ -1,0 +1,88 @@
+% Requires \usepackage{booktabs}
+
+\begin{table*}[t]
+\centering
+\caption{Dataset construction differences between the v3 future-stability benchmark and the v4 candidate-pool benchmark.}
+\label{tab:v3_v4_dataset_difference}
+\small
+\begin{tabular}{p{0.21\linewidth}p{0.36\linewidth}p{0.36\linewidth}}
+\toprule
+Aspect & v3 future-stability benchmark & v4 candidate-pool benchmark \\
+\midrule
+Experiment role
+& Evaluates whether current cellular-DQI features can predict short-term future link quality.
+& Constructs a larger trace-augmented multi-candidate benchmark for candidate ranking. \\
+\addlinespace
+Input data
+& \texttt{dqi\_cellular\_downlink\_samples.parquet}.
+& Same processed PCell downlink sample file as v3. \\
+\addlinespace
+Base sample scale
+& 51,450 processed Berlin cellular A3D downlink PCell rows after missing-value filtering.
+& Starts from the same 51,450 processed PCell rows, then expands them into candidate groups. \\
+\addlinespace
+Feature fields
+& \texttt{snr\_db}, \texttt{rss\_dbm}, \texttt{bandwidth\_mhz}, and \texttt{cci}.
+& Same feature fields. v4 does not perturb or synthesize feature values. \\
+\addlinespace
+Split policy
+& Chronological 70/30 split. Future labels are matched only within the same split.
+& Same chronological split. Candidate pools are also built independently inside train/test splits. \\
+\addlinespace
+Candidate definition
+& Uses same-timestamp PCell observations for ranking evaluation. It does not create same-device multi-cell candidate sets.
+& Materializes two candidate-pool modes: \texttt{exact\_timestamp} and \texttt{same\_device\_window}. \\
+\addlinespace
+Main candidate semantics
+& Future-quality evaluation over observed PCell records; all candidate ages are zero because candidates are same-timestamp records.
+& \texttt{same\_device\_window} selects recently observed real PCell candidates from the same device within a 900 s window, with fixed $K=10$. \\
+\addlinespace
+Materialized output dataset
+& No new candidate-pool dataset is materialized; future labels and predictions are generated for the v3 experiment outputs.
+& Materializes \texttt{dqi\_cellular\_candidate\_pool\_v4.parquet} with 406,600 rows and 62,856 candidate groups. \\
+\addlinespace
+3 s future-label scale
+& 34,031 train rows and 14,278 test rows have exact 3 s future labels.
+& \texttt{exact\_timestamp} has the same 3 s future-label source. In \texttt{same\_device\_window}, future-label coverage is sparse, about 9.3\%. \\
+\addlinespace
+Test ranking groups
+& At the 3 s horizon, there are 4,336 ranking-eligible test groups, all with group size 2.
+& The K=10 \texttt{same\_device\_window} test split has 13,505 ranking groups and 135,050 candidate rows. \\
+\addlinespace
+Candidate age
+& 0 s for same-timestamp comparisons.
+& In the K=10 same-device window pool, median candidate age is 231 s, P90 is 578 s, and the maximum is 900 s. \\
+\addlinespace
+Best-supported claim
+& Supports future-stability analysis, especially whether CCI helps non-linear models predict short-term future quality.
+& Supports route-window K=10 current-QoS candidate ranking and tests whether bandwidth-only selection is sufficient in a larger candidate pool. \\
+\addlinespace
+Main limitation
+& Does not validate true same-device simultaneous multi-cell selection; effective test ranking is mainly a two-candidate problem.
+& Does not represent simultaneous observation of 10 cells by one VT; it is a trace-augmented historical candidate benchmark, and K=10 future ranking is not supported by current future-label coverage. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\caption{Key size statistics for v3 and v4 dataset construction.}
+\label{tab:v3_v4_dataset_size}
+\small
+\begin{tabular}{lrp{0.36\linewidth}}
+\toprule
+Item & v3 & v4 \\
+\midrule
+Processed PCell rows used as source & 51,450 & 51,450 \\
+Materialized candidate-pool rows & -- & 406,600 \\
+Materialized candidate groups & -- & 62,856 \\
+3 s future-labeled train rows & 34,031 & 34,031 in exact-timestamp track \\
+3 s future-labeled test rows & 14,278 & 14,278 in exact-timestamp track \\
+3 s ranking-eligible test groups & 4,336 & 4,336 in exact-timestamp track \\
+K=10 same-device-window train groups & -- & 22,010 \\
+K=10 same-device-window test groups & -- & 13,505 \\
+K=10 same-device-window rows & -- & 355,150 \\
+K=10 future-label coverage & -- & about 9.3\% \\
+\bottomrule
+\end{tabular}
+\end{table}

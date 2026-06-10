@@ -1,0 +1,6 @@
+pandas>=3.0
+pyarrow>=24.0
+scikit-learn>=1.8
+scipy>=1.16
+matplotlib>=3.10
+torch>=2.0

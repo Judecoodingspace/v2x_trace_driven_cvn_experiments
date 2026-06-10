@@ -1,0 +1,7 @@
+Track,Feature controlled by equal BW,Candidate groups,Ranking accuracy,Top-1 gain vs random (Mbps),Mean regret (Mbps)
+Exact future,SNR only,625,0.7152,12.94,4.17
+Exact future,RSS only,625,0.8416,15.35,1.77
+Exact future,CCI only,379,0.5646,3.70,8.28
+Window current,SNR only,8693,0.5974,61.54,10.09
+Window current,RSS only,8693,0.3986,40.69,30.94
+Window current,CCI only,8693,0.2614,16.65,54.98

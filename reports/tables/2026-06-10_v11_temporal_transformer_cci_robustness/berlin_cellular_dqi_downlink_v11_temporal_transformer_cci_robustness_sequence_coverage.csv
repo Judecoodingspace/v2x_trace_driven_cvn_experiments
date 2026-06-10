@@ -1,0 +1,4 @@
+split,horizon_seconds,rows,rows_with_past,past_share,mean_sequence_length,median_sequence_length,p10_sequence_length,max_sequence_length
+all,,51450,51014,0.9915257531584062,48.5912342079689,60.0,14.0,60
+train,3,34031,33793,0.9930063765390379,50.231818048250126,60.0,17.0,60
+test,3,14278,14129,0.9895643647569687,46.10155483961339,60.0,11.0,60
