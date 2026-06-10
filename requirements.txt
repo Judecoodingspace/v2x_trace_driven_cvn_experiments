@@ -1,6 +1,29 @@
-pandas>=3.0
-pyarrow>=24.0
-scikit-learn>=1.8
-scipy>=1.16
+# ===== Core Data & Scientific Stack =====
+pandas>=2.2
+pyarrow>=18.0
+numpy>=2.0
+scipy>=1.14
+
+# ===== Machine Learning =====
+scikit-learn>=1.6
+
+# ===== Visualization =====
 matplotlib>=3.10
-torch>=2.0
+
+# ===== PyTorch =====
+# ┌──────────────────────────────────────────────────────────────┐
+# │ GPU 安装 (RTX 5060 / Blackwell / CUDA 12.8):                 │
+# │   pip install torch>=2.6 --index-url                         │
+# │   https://download.pytorch.org/whl/cu128                     │
+# │                                                              │
+# │ CPU 安装 (旧 PC / GTX 1650 无 CUDA 支持):                      │
+# │   pip install torch>=2.6 --index-url                         │
+# │   https://download.pytorch.org/whl/cpu                        │
+# │                                                              │
+# │ 说明: torch 不写在下面的固定依赖里，请手动选择上述命令安装        │
+# │ RTX 5060 = Blackwell sm_120, 需要 torch>=2.5 (推荐 2.6+)      │
+# │ GTX 1650 = Turing sm_75, torch>=2.0 即可但 2.6+ 需 CPU 模式   │
+# └──────────────────────────────────────────────────────────────┘
+
+# 取消下面这行的注释可以使用 CPU 版本（两台 PC 通用但训练慢）:
+# torch>=2.6
